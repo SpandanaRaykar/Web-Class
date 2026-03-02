@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        nav{
+            height: 75px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: white;
+            box-shadow: 3px 3px 8px grey;
+        }
+        #logo,#menu{
+            height: 75px ;
+            width: 210px;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        div img{
+            height: 190px;
+            width: 190px;
+            mix-blend-mode: multiply;
+        }
+        #menu a{
+            text-decoration: none;
+            color: rgb(13, 193, 252);
+        }
+        #container{
+            height: 80vh;
+            padding-left: 10px;
+            color: rgb(75, 74, 74);
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            background-color: powderblue;
+        }
+        #container>div{
+            
+            height: 210px;
+            width: 210px;
+            background-color: white;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div id="logo" >
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMJVd0Wg_6IKVOFy2HMZD4Evy8aQ-uY8BuhQ&s" alt="">
+        </div>
+        <div id="menu" style="width: 350px;">
+            <a href="">HOME</a>
+            <a href="">ABOUT</a>
+            <a href="">CONTACTS</a>
+            <a href="">PROFILE</a>
+        </div>
+    </nav>
+    <br>
+    <div id="container">
+        <div id="child1"><img src="https://i.travelapi.com/lodging/11000000/10940000/10939100/10939060/80ac7c72_z.jpg" alt=""></div>
+        <div id="child2"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-cPEPYPEJT6ZL4xlWgIrY3anDR5YFMw9TJA&s" alt=""></div>
+        <div id="child3"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk0eQ46hQLi8JTC5BvzoFLGkmVr5sJLY6fEQ&s" alt=""></div>
+        <div id="child4"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX9xRBlGLxnoTquzPZ5UjgqfvAc0UZYQfu2g&s" alt=""></div>
+    </div>
+</body>
+</html>

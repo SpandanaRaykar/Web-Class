@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brand</title>
+    <style>
+        *{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        nav{
+            height: 75px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            
+        }
+        #left,#right{
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+        }
+        #left>div,#right>div{
+                height: 75px;
+                width: 230px;
+                display: flex;
+                justify-content: space-evenly;
+                align-items: center;
+        }
+        a{
+            text-decoration: none;
+        }
+        .blak{
+            a:link,a:visited{
+            color: rgb(87, 85, 85);
+        }
+        a:hover{
+            color: white;
+        }
+        }
+        #last{
+            a:hover{
+                color: black;
+            }
+        }
+        button{
+            background-color: transparent;
+            color: white;
+            border: 1px solid white;
+            border-radius: 4px;
+            height: 40px;
+            width: 80px;
+        }
+    </style>
+</head>
+<body>
+    <nav style="background-color: #212529;">
+        <div id="left">
+            <div style="width: 100px; color: white; font-size: larger;">Brand</div>
+            <div class="blak">
+                <a href="">Home  </a>
+                <a href="">About  </a>
+                <a href="">Products  </a>
+            </div>
+        </div>
+        <div id="right">
+            <div style="height: 40px; 
+            background-color: white;
+            color: rgb(145, 142, 142);
+            justify-content: flex-start;
+            padding-left: 20px;
+            border-radius: 4px;">
+            Search</div>
+            <div style="width: 100px;"><button>Search</button></div>
+        </div>
+    </nav>
+    <br>
+
+    <nav style="background-color: #0D6EFD;">
+        <div id="left">
+            <div style="width: 100px; color: white; font-size: larger;">Brand</div>
+            <div class="blak">
+                <a href="">Home  </a>
+                <a href="">About  </a>
+                <a href="">Products  </a>
+            </div>
+        </div>
+         <div id="right">
+            <div style="height: 40px; 
+            background-color: white;
+            color: rgb(145, 142, 142);
+            justify-content: flex-start;
+            padding-left: 20px;
+            border-radius: 4px;">
+            Search</div>
+            <div style="width: 100px;"><button>Search</button></div>
+        </div>
+    </nav>
+    <br>
+
+    <nav style="background-color: #E3F2FD;">
+        <div id="left">
+            <div style="width: 100px; color: black; font-size: larger;">Brand</div>
+            <div class="blak" id="last">
+                <a href="">Home  </a>
+                <a href="">About  </a>
+                <a href="">Products  </a>
+            </div>
+        </div>
+         <div id="right">
+            <div style="height: 40px; 
+            background-color: white;
+            color: rgb(145, 142, 142);
+            justify-content: flex-start;
+            padding-left: 20px;
+            border-radius: 4px;">
+            Search</div>
+            <div style="width: 100px;"><button style="color:#0D6EFD ;
+            border: 1px solid #0D6EFD;">Search</button></div>
+        </div>
+    </nav>
+</body>
+</html>
